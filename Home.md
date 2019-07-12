@@ -4,10 +4,10 @@ Welcome to Expense App
 
 ### Following tech stack is used in the application:
 
-1) [Postgres](https://github.com/adityaskarnik/expense_app/blob/master/Postgres.md)
+1) [Postgres](https://github.com/adityaskarnik/expense_app/wiki/Postgres)
 
-2) [SQLite](https://github.com/adityaskarnik/expense_app/blob/master/wiki/SQLIte.md)
+2) [SQLite](https://github.com/adityaskarnik/expense_app/wiki/SQLIte)
 
-3) [Celery](https://github.com/adityaskarnik/expense_app/blob/master/wiki/Celery.md)
+3) [Celery](https://github.com/adityaskarnik/expense_app/wiki/Celery)
 
 4) Django
