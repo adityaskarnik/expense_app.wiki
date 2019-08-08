@@ -26,34 +26,3 @@ Now to view you data has been successfully imported to json, run the query:
 SELECT * FROM table_name
 ```
 Here you will get the output. Now you have successfully imported the json in to sqlite3 database
-
-
-## Exporting to csv
-Connect to database with:
-```
-sqlite3 db.sqlite3 #db.sqlite3 is your own database filename
-```
-<br>
-
-Specifying that you need the Column headers also:
-```
-.headers on
-```
-<br>
-Select the file type:
-
-```
-.mode csv
-```
-<br>
-Filename
-
-```
-.output dump.csv
-```
-<br>
-Selecting the columns from the table:
-
-```
-SELECT * FROM table_name;
-```
