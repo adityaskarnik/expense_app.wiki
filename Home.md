@@ -8,6 +8,8 @@ Welcome to Expense App
 
 2) [SQLite](https://github.com/adityaskarnik/expense_app/wiki/SQLite)
 
+3) [SQLite to PostgreSQL](https://github.com/adityaskarnik/expense_app/wiki/SQLite-to-PostgreSQL)
+
 3) [Celery](https://github.com/adityaskarnik/expense_app/wiki/Celery)
 
 4) [ELK (Elasticsearch Kibana)](https://github.com/adityaskarnik/expense_app/wiki/ELK)
